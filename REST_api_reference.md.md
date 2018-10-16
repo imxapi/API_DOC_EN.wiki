@@ -104,7 +104,7 @@ API reference
 | Field	|Type	| Description | Value range |
 | -------- | -------- |-------- |-------- |
 |matchcoin_id	| Number	| Trading pair ID| |
-|time_type	| Number	| k线时间类型 | `1,5,15,30,60,240,D,W,M`|
+|time_type	| Number	| K line chart type | `1,5,15,30,60,240,D,W,M`|
 
 - Return parameters:
 
@@ -696,6 +696,5 @@ API reference
   }
 }
 ```
-
 
 
