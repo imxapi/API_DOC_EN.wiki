@@ -1,14 +1,14 @@
 # REST_CODE
 
 >
-Http Request Code
+http request status code
 >
 
 
-| Code | Description |
+| Status code  | Description |
 | -------- | -------- |
-| `200`   | `Success`   |
-| 500  | Service Error   |
-| 422  | Validate Fail  |
-| 401  | Access Key Error   |
-| -200 or -1  | Other Error   |
+| `200`   | `Request successfully`   |
+| 500  | Server error   |
+| 422  | Verification failed  |
+| 401  | Access Key error or invalid   |
+| -200 or -1  | Operation failed   |
