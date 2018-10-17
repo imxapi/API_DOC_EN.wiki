@@ -19,7 +19,8 @@ API reference
 | Market data   | <a href="#api/v1/coin_matching">`GET` api/v1/coin_matching</a> | Get all trading pairs |  ✖ |
 | Market data   | <a href="#api/v1/kline">`GET` api/v1/kline</a> | Get trading pair K chart |  ✖ |
 | Market data   | <a href="#api/v1/transaction/realtimeDone">`GET` api/v1/transaction/realtimeDone</a> |Real-time transaction data |  ✖ |
-| Market data   | <a href="#api/v1/ticker">`GET` api/v1/ticker</a> |Get market data|  ✔ |
+| Market data   | <a href="#api/v1/ticker">`GET` api/v1/ticker</a> |Get symbol market data|  ✖ |
+| Market data   | <a href="#api/v1/ticker_all">`GET` api/v1/ticker_all</a> |Get all market data|  ✖ |
 | Market data   | <a href="#api/v1/getLatestPrice">`GET` api/v1/getLatestPrice</a> |Get the latest price of the specified coin |  ✔ |
 | Market data   | <a href="#api/v1/transactionRate">`GET` api/v1/transactionRate</a> |Trading fee rate |  ✖ |
 | Transaction coin info   | <a href="#api/v1/currencyList">`GET` api/v1/currencyList</a> | The list of currencies available|  ✖ |
@@ -178,7 +179,7 @@ API reference
 }
 ```
 
-### <a name="api/v1/ticker">`GET` `Get market data` api/v1/ticker </a>
+### <a name="api/v1/ticker">`GET` `Get symbol market data` api/v1/ticker </a>
 
 - Request parameter:
 
@@ -213,6 +214,43 @@ API reference
         "buy": 0.0009,
         "sell": 0.001
     }
+}
+```
+
+### <a name="api/v1/ticker_all">`GET` `Get all market data` api/v1/ticker_all </a>
+
+- Return parameters:
+
+| Field	|Type	| Description |
+| -------- | -------- |-------- |
+| date | Int | timestamp |
+| ticker | Object |  |
+| ticker.symbol | String | symbol name |
+| ticker.high | String | High price |
+| ticker.last | String | Last Price |
+| ticker.low | String | Low price |
+| ticker.vol | Float | 24h average price |
+| ticker.buy | Float | Buy price |
+| ticker.sell | Float | Sell price |
+| ticker.change | Float | Change price |
+
+- Return json:
+
+```json
+{
+  "date": 1539743949,
+  "ticker": [
+    {
+      "symbol": "eth_usdt",
+      "high": "216.54",
+      "last": "215.65",
+      "low": "211.87",
+      "vol": 12437.03,
+      "buy": 215,
+      "sell": 215.74,
+      "change": 1.17
+    }
+  ]
 }
 ```
 
@@ -696,5 +734,6 @@ API reference
   }
 }
 ```
+
 
 
